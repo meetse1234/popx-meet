@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/popx-meet/static/css/main.ad4bbdcc.css",
+    "main.js": "/popx-meet/static/js/main.f9485aaf.js",
+    "static/js/453.c63f1065.chunk.js": "/popx-meet/static/js/453.c63f1065.chunk.js",
+    "index.html": "/popx-meet/index.html",
+    "main.ad4bbdcc.css.map": "/popx-meet/static/css/main.ad4bbdcc.css.map",
+    "main.f9485aaf.js.map": "/popx-meet/static/js/main.f9485aaf.js.map",
+    "453.c63f1065.chunk.js.map": "/popx-meet/static/js/453.c63f1065.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ad4bbdcc.css",
+    "static/js/main.f9485aaf.js"
+  ]
+}
